@@ -1,0 +1,1 @@
+TAČR TJ02000293: Rozvoj komunikačních kompetencí novou vzdělávací metodikou, vycházející z objektivního hodnocení biosignálů performera a recipienta.
