@@ -1,7 +1,3 @@
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+# Obsah
+* [Persvaze a její význam](https://github.com/janouseko/persuasion/wiki/Persvaze-a-jej%C3%AD-v%C3%BDznam)
+* [Software pro hodnocení persvaze](https://github.com/janouseko/persuasion/wiki/Software-pro-hodnocen%C3%AD-persvaze)
