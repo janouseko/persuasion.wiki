@@ -15,9 +15,13 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem chování `
 
 * `arousal_is_low`: proměnná typu `bool` nabývající hodnotu `True` ve všech momentech, při nichž je hodnota arousalu nižší nebo rovná 5%.
 
-* `arousal_activity_mean_numeric`: proměnná typu `float32` nabývající hodnotu `True` ve všech momentech, při nichž je hodnota arousalu vyšší nebo rovná 95%.  
+* `arousal_activity_mean_numeric`: proměnná typu `float32`, vyjadřující průměrnou hodnotu arousalu v každém úseku performance. Hodnota je vypočítána jako aritmetický průměr hodnot arousalů v daném úseku.   
 
-* `performative_capacity_selfevaluation`: subjektivní hodnocení vlastních performativních schopností (dlouhodobé, generické - nikoliv přímo během experimentu), parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`. 
+* `arousal_activity_mean_verbal`: verbální ekvivalent proměnné `arousal_activity_mean_numeric` nabývající hodnotu `strong` v době, kdy je průměrná hodnota `arousal_activity_mean_numeric` vyšší než 50% a hodnotu `weak` všude jinde.
+
+
+
+
 
 * `performation_quality_selfevaluation`: subjektivní hodnocení kvality performance během konkrétního experimentu, parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`.
 
