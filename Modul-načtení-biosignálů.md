@@ -9,4 +9,7 @@ Je vytvořena časová osa pokrývající rozsah trvání performance. Signály 
 Je vytvořena struktura pracovní databáze a naplněna její část asociovaná s přezpracovanými biologickými záznamy. Hierarchická struktura databáze respektuje šablonu.
 
 # Vstupy
-Databáze biosignálů, formát `*.pickle`.
+Databáze biosignálů, formát `*.pickle`. Označení biosignálů je následující:
+`timestamp`: časová osa experimentu, relativně vztažená k začátku performance. Vyjadřuje dobu uplynulou od začátku performance v sekundách.
+`res`: záznam respirační křivky hrudního elastického snímače. Vyjadřuje relativní změny objemu hrudníku během dechového vzorce a je vyjádřena v mV.
+`res_amp`: Hilbertovou transformací vypočítaná a následně vyhlazená amplituda respirační křivky. Vyjadřuje 
