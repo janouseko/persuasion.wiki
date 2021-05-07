@@ -36,6 +36,23 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. 
 
 * `is_recipient_respiratory_feedback`: vyjadřuje, zda se během performance soustředil performer na recipientův dech. Pokud ano, pak parametr nabývá hodnoty `True`, jinak `False`. 
 
+* `is_recipient_eyecontact`: stanovuje, zda mezi perforerem a recipientem existoval během performance oční kontakt `True`, nebo ne `False`. 
+
+* `is_performer_respiratory`: určuje, zda se performer soustředil `True` na svůj dech, nebo nesoustředil `False`. 
+
+* `device_disturbing`: stanovuje, zda performera rušila `True` manipulace se záznamovým zařízením pro akvizici arousalu a valence, nebo zda mu ovládání zařízení nečinilo žádné potíže během experimentu a nerušilo jej `False`. 
+
+* `recipient_feedback_form`: je `string` řetězcem popisujícím způsob, jakým performer vnímal recipienta (pokud jej během performance vnímal.) 
+
+* `pause_performation_form`: je `string` řetězcem popisujícím způsob, jakým performer vyjdařoval klid. Vyjadřuje, zda peformer v době performance klidu působil na recipienta zklidňujícím působením, nebo zda v době performance klidu vůbec neperformoval. 
+
+* `respiratory_feedback_reasoning': je `string` řetězec, popisující, jakým způsobem performer na základě vizuálního pozorování hodnotil změny dechového vzorce recipienta. 
+
+* `eye_contact_reasoning`: je to samé pro oční kontakt.
+
+* `persuasion_segment_selfevaluation_reasoning` je `string` řetězec neurčené délky, popisující důvod, proč se performer domnívá, že některá část jeho performance byla nejvíc persvazivní a jiná nejméně persvazivní. 
+ 
+
 
 
 
