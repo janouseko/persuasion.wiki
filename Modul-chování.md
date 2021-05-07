@@ -52,7 +52,8 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. 
 
 * `persuasion_segment_selfevaluation_reasoning` je `string` řetězec neurčené délky, popisující důvod, proč se performer domnívá, že některá část jeho performance byla nejvíc persvazivní a jiná nejméně persvazivní. 
  
-
+# Výstupy
+Pracovní databáze je uložena ve formátu `.pickle` na lokální disk do pracovního adresáře.
 
 
 
