@@ -2,18 +2,14 @@
 Modul přístrojů slouží k definování parametrů použitých akvizičních zařízení. 
 
 # Použití
-Pro záznam biosignálů byla využita akviziční zařízení, blíže popsaná v [Metodice pro hodnocení míry persvaze](). 
-
-Je vytvořena časová osa pokrývající rozsah trvání performance. Signály v databázi záznamů jsou již převzorkovány na společnou vzorkovací frekvencí, činící 500 Hz.
-
-Je vytvořena struktura pracovní databáze a naplněna její část asociovaná s přezpracovanými biologickými záznamy. Hierarchická struktura databáze respektuje šablonu.
+Pro záznam biosignálů byla využita akviziční zařízení, blíže popsaná v [Metodice pro hodnocení míry persvaze](). Pro účely stanovení míry persvaze z jimi naměřených dat je podstatné k časovým řadám záznamů přistupovat s individuálními vzorkovacími frekvencemi, aby byla zajištěna jejich synchronicita. Alternativní možností je všechny signály převzorkovat na společnou vzorkovací frekvenci. Signály v databázi záznamů jsou již převzorkovány na společnou vzorkovací frekvencí, činící 500 Hz. Dále je pro účely stanovení přesnosti odhadu persvaze důležité znát rozlišení jednotlivých biosignálů, k čemuž slouží definice parametrů `resolution` pro každý zpracovávaný biosignál. 
 
 # Vstupy
-Databáze biosignálů, formát `*.pickle`. Označení biosignálů je následující:
+Vstupem je strukturovaná databáze vytvořená předchozím modulem anotací. Informace o vzorkovací frekvenci jsou přidány formou importu konstanty `FS` z modulu `constants.py`. Informace o rozlišení jsou přidány formou `string` řetězců. 
 
-`timestamp`: časová osa experimentu, relativně vztažená k začátku performance. Vyjadřuje dobu uplynulou od začátku performance v sekundách.
+`eeg_resolution`: je nastaveno na 2 uV pro každou z EEG elektrod (TP9, AF7, AF8, TP10).
 
-`res`: záznam respirační křivky hrudního elastického snímače. Vyjadřuje relativní změny objemu hrudníku během dechového vzorce a je vyjádřena v mV.
+`res_resolution`: je nastaveno jako bezrozměrná veličina kvůli tomu, že respirační křivka je snímána elasti
 
 `res_amp`: Hilbertovou transformací vypočítaná a následně vyhlazená amplituda respirační křivky. Vyjadřuje časový vývoj amplitudy dechové křivky, tedy jde o časový vývoj absolutních hodnot rozdílů sousledných vrcholů (při nádechu) a údolí (při výdechu) respirační křivky. Je bezrozměrnou veličinou. 
 
