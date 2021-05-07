@@ -64,43 +64,6 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem chování `
 * `eeg_af7_beta_activity_energy`, `eeg_af8_beta_activity_energy`, `eeg_tp9_beta_activity_energy` a `eeg_tp10_beta_activity_energy`: energie v pásmu beta pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v každém úseku performance. Parametr má formát `float` a jednotku [V^2/Hz].
 
 * `eeg_af7_beta_total_energy`, `eeg_af8_beta_total_energy`, `eeg_tp9_beta_total_energy` a `eeg_tp10_beta_total_energy`: energie v pásmu beta pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v celé performanci. Parametr má formát `float` a jednotku [V^2/Hz].
-
-
-* `performation_persuasion_selfevaluation`: subjektivní hodnocení persvazivnosti performance během konkrétního experimentu, parametr může nabývat hodnot `True` nebo `False` (případně `NaN` pro situace, které performer neumí posoudit) ve formátu `bool`.
-
-* `most_persuasion_segment_selfevaluation`: subjektivní hodnocení nejvíce persvazivního momentu performance. Parametr je pointerem, ukazujícím na čas výskytu tohoto momentu. Pointer na příslušný čas ukazuje ve formě pořadí vzorku (tj. zahrnuje vzorkovací frekvenci) a je vyjádřen číslem ve formátu `int`. 
-
-* `less_persuasion_segment_selfevaluation`: to samé pro nejméně persvazivní moment.
-
-* `hardest segment`: to samé pro nejobtížnější moment.
-
-* `easiest segment`: to samé pro nejlehčí moment.
-
-* `pleasant segment`: to samé pro nejpříjemnější moment.
-
-* `unpleasant segment`: to samé pro nejnepříjemnější moment.
-
-* `is_pause_performation_dialoque`: subjektivní hodnocení existence vazby mezi performerem a recipientem během období komunikačního klidu. Parametr formátu `bool` nabývá hodnot `True` v případě, že performer indikoval zachování vazby i v době, kdy neperformoval či performoval neutrální emoci, v opačném případě nabývá hodnoty `False`. 
-
-* `is_recipient_feedback`: vyjadřuje, zda performer reagoval během peformance na svého recipienta (`True`) nebo nikoliv (`False`).
-
-* `is_recipient_respiratory_feedback`: vyjadřuje, zda se během performance soustředil performer na recipientův dech. Pokud ano, pak parametr nabývá hodnoty `True`, jinak `False`. 
-
-* `is_recipient_eyecontact`: stanovuje, zda mezi perforerem a recipientem existoval během performance oční kontakt `True`, nebo ne `False`. 
-
-* `is_performer_respiratory`: určuje, zda se performer soustředil `True` na svůj dech, nebo nesoustředil `False`. 
-
-* `device_disturbing`: stanovuje, zda performera rušila `True` manipulace se záznamovým zařízením pro akvizici arousalu a valence, nebo zda mu ovládání zařízení nečinilo žádné potíže během experimentu a nerušilo jej `False`. 
-
-* `recipient_feedback_form`: je `string` řetězcem popisujícím způsob, jakým performer vnímal recipienta (pokud jej během performance vnímal.) 
-
-* `pause_performation_form`: je `string` řetězcem popisujícím způsob, jakým performer vyjdařoval klid. Vyjadřuje, zda peformer v době performance klidu působil na recipienta zklidňujícím působením, nebo zda v době performance klidu vůbec neperformoval. 
-
-* `respiratory_feedback_reasoning': je `string` řetězec, popisující, jakým způsobem performer na základě vizuálního pozorování hodnotil změny dechového vzorce recipienta. 
-
-* `eye_contact_reasoning`: je to samé pro oční kontakt.
-
-* `persuasion_segment_selfevaluation_reasoning` je `string` řetězec neurčené délky, popisující důvod, proč se performer domnívá, že některá část jeho performance byla nejvíc persvazivní a jiná nejméně persvazivní. 
  
 # Výstupy
 Pracovní databáze je uložena ve formátu `.pickle` na lokální disk do pracovního adresáře.
