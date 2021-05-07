@@ -35,4 +35,6 @@ Databáze biosignálů, formát `*.pickle`. Označení biosignálů je následuj
 
 `arousal`: průběh arousalu probandů, kontinuálně zaznamenávaného během performativní akce. Je vyjádřený v procentech, kdy 100% odpovídá maximálnímu arousalu a 0% žádnému.
 
-`valence`: průběh valence probandů, kontinuálně zaznamenávané během performativní akce. Je vyjádřený v procentech, přičemž -50% odpovídá maximálně negativní valenci, 0% odpovídá neutrální valenci a +50% odpovídá maximálně pozitivní valenci.  
+`valence`: průběh valence probandů, kontinuálně zaznamenávané během performativní akce. Je vyjádřený v procentech, přičemž -50% odpovídá maximálně negativní valenci, 0% odpovídá neutrální valenci a +50% odpovídá maximálně pozitivní valenci. 
+
+`marker`: obecná časová značka, jíž performeři a recipienti využívali pro označení mimořádné události během experimentů. V záznamech označuje převážně začátky a konce experimentů. Jde o binární veličinu, vyjádřenou v procentech. Stav 0% označuje běžnou situaci, stav 100% označuje výskyt mimořádné situace. 
