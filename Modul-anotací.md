@@ -12,3 +12,5 @@ Parametr `is_persuasion` nabývá hodnoty `True`/`False`/`NaN`, kde `True` ozna�
 Parametr `emotion` nabývá hodnot `neutral` pro úseky, v nichž performer performativně nepůsobil nebo peformoval neutrální emoci, `anger` označuje agresivní emoci, `peace` označuje uklidňující emoci, `waggishness` označuje rozpustilou emoci. Hodnoty parametru `emotion` reflektují performativní zadání a mohou být proto při využití softwaru pro  analýzu vlastních naměřených dat upraveny (spolu s alokací paměti `string` řetězce).  
 
 # Výstupy
+Pracovní databáze je uložena ve formátu `.pickle` na lokální disk do pracovního adresáře.
+
