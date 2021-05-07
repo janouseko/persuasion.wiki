@@ -19,6 +19,29 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem chování `
 
 * `arousal_activity_mean_verbal`: verbální ekvivalent proměnné `arousal_activity_mean_numeric` nabývající hodnotu `strong` v době, kdy je průměrná hodnota `arousal_activity_mean_numeric` vyšší než 50% a hodnotu `weak` všude jinde.
 
+* `arousal_activity_groupmean_numeric`: proměnná typu `float32`, vyjadřující skupinovou průměrnou hodnotu arousalu v každém úseku performance (jde tedy o průměr průměrů). Hodnota je vypočítána jako (skupinová) průměrná hodnota aritmetických průměrů hodnot arousalů v daném úseku.   
+
+* `arousal_activity_groupmean_verbal`: verbální ekvivalent proměnné `arousal_activity_groupmean_numeric` nabývající hodnotu `strong` v době, kdy je průměrná hodnota `arousal_activity_groupmean_numeric` vyšší než 50% a hodnotu `weak` všude jinde.
+
+* `valence_activity_mean_numeric`: proměnná typu `float32`, vyjadřující průměrnou hodnotu valence v každém úseku performance. Hodnota je vypočítána jako aritmetický průměr hodnot valence v daném úseku.   
+
+* `valence_activity_mean_verbal`: verbální ekvivalent proměnné `valence_activity_mean_numeric` nabývající hodnotu `strong` v době, kdy je průměrná hodnota `valence_activity_mean_numeric` vyšší než 50% a hodnotu `weak` všude jinde.
+
+* `valence_activity_groupmean_numeric`: proměnná typu `float32`, vyjadřující skupinovou průměrnou hodnotu valence v každém úseku performance (jde tedy o průměr průměrů). Hodnota je vypočítána jako (skupinová) průměrná hodnota aritmetických průměrů hodnot valencí v daném úseku.   
+
+* `valence_activity_groupmean_verbal`: verbální ekvivalent proměnné `valence_activity_groupmean_numeric` nabývající hodnotu `strong` v době, kdy je průměrná hodnota `valence_activity_groupmean_numeric` vyšší než 50% a hodnotu `weak` všude jinde.
+
+* `hr_smooth_activity_mean`: průměrná hodnota srdeční frekvence v každém úseku performance. Proměnná nabývá hodnotu typu `int` vyjadřující počet úderů srdce za minutu, BPM.
+
+* `acc_activity_amount`: celková míra lineárního zrychlení v každém úseku performance. Proměnná nabývá hodnotu typu `float32` a vyjadřuje množství pohybu v jednotkách gravitačního zrychlení, tj. v g.
+
+* `acc_total_amount`: celková míra lineárního zrychlení během celé performance. Proměnná nabývá hodnotu typu `float32` a vyjadřuje množství pohybu v jednotkách gravitačního zrychlení, tj. v g.
+
+* `gyro_activity_amount`: celková míra úhlového zrychlení v každém úseku performance. Proměnná nabývá hodnotu typu `float32` a vyjadřuje množství pohybu v jednotkách úhlového zrychlení, tj. v °/s.
+
+* `gyro_total_amount`: celková míra úhlového zrychlení během celé performance. Proměnná nabývá hodnotu typu `float32` a vyjadřuje množství pohybu v jednotkách úhlového zrychlení, tj. v °/s.
+
+
 
 
 
