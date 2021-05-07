@@ -1,18 +1,21 @@
 # Význam
-Modul analýzy vypočítává přes 40 parametrů biosignálů a signálů, které mohou sloužit pro vyhodnocení persvazivity performance. Těmito parametry rozšiřuje pracovní databázi. 
+Modul analýzy vypočítává přes 40 parametrů biosignálů a signálů, sloužících pro vyhodnocení persvazivity performance. Těmito parametry rozšiřuje pracovní databázi. 
 
 # Použití
-Modul analýzy v sobě obsahuje řadu funkcí pro výpočet deskriptivních parametrů z původních biosignálů i z nich odvozených signálů. Obsahuje rovněž definici spektrálních pásem elektroencefalografického signálu a definice funkcí pro výpočet absolutní energie v těchto pásmech. 
-
-Tento modul inkorporuje odpovědi dotazníkových šetření performerů do strukturované pracovní databáze. Jeho účelem je jednak přiřadit odpovědi ke korektnímu identifikátoru performera a jednak redukovat jejich textovou podobu do strojově zpracovatelného parametru. Pro tento účel je využita redukce odpovědí do tří datových typů: 
-* `int`, umožňující přiřadit míru příslušnosti vyjádření ke škále 1 - 10 bodů (1 = nejméně, 10 = nejvíce), 
-* `bool`, vyhovující otázkám typu ano/ne,
-* `string` k textovým odpovědím. 
+Modul analýzy v sobě obsahuje řadu funkcí pro výpočet deskriptivních parametrů z původních biosignálů i z nich odvozených signálů. Obsahuje rovněž definici spektrálních pásem elektroencefalografického signálu a definice funkcí pro výpočet absolutní energie v těchto pásmech. Detailní popisy jednotlivých parametrů včetně jejich datových typů jsou uvedeny níže.
 
 # Vstupy
-Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. Do strukturované databáze jsou následně v sekci `behaviour` přidány následující parametry:
+Vstupem je strukturovaná databáze vytvořená předchozím modulem chování `evaluate_behaviour.py`. Do strukturované databáze jsou následně v sekci `analysis` přidány následující parametry:
 
-* `state`: mentální úsilí probanda v daném okamžiku, parametr může nabývat hodnot `active`, `passive` a `ready` ve formátu `string`.
+* `arousal_is_start`: proměnná typu `bool` nabývající hodnotu `True` v momentech začátku zvýšení arousalu, všude jinde má hodnotu `False`. 
+
+* `arousal_is_end`: proměnná typu `bool` nabývající hodnotu `True` v momentech poklesu arousalu na konci performance emocí, všude jinde má hodnotu `False`. 
+
+* `arousal_is_high`: proměnná typu `bool` nabývající hodnotu `True` ve všech momentech, při nichž je hodnota arousalu vyšší nebo rovná 95%. 
+
+* `arousal_is_low`: proměnná typu `bool` nabývající hodnotu `True` ve všech momentech, při nichž je hodnota arousalu nižší nebo rovná 5%.
+
+* `arousal_activity_mean_numeric`: proměnná typu `float32` nabývající hodnotu `True` ve všech momentech, při nichž je hodnota arousalu vyšší nebo rovná 95%.  
 
 * `performative_capacity_selfevaluation`: subjektivní hodnocení vlastních performativních schopností (dlouhodobé, generické - nikoliv přímo během experimentu), parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`. 
 
