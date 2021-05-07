@@ -1,0 +1,7 @@
+# Význam
+
+# Použití
+
+# Vstupy
+
+# Výstupy
