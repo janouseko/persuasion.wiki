@@ -12,4 +12,5 @@ Je vytvořena struktura pracovní databáze a naplněna její část asociovaná
 Databáze biosignálů, formát `*.pickle`. Označení biosignálů je následující:
 `timestamp`: časová osa experimentu, relativně vztažená k začátku performance. Vyjadřuje dobu uplynulou od začátku performance v sekundách.
 `res`: záznam respirační křivky hrudního elastického snímače. Vyjadřuje relativní změny objemu hrudníku během dechového vzorce a je vyjádřena v mV.
-`res_amp`: Hilbertovou transformací vypočítaná a následně vyhlazená amplituda respirační křivky. Vyjadřuje 
+`res_amp`: Hilbertovou transformací vypočítaná a následně vyhlazená amplituda respirační křivky. Vyjadřuje časový vývoj amplitudy dechové křivky, tedy jde o časový vývoj absolutních hodnot rozdílů sousledných vrcholů (při nádechu) a údolí (při výdechu) respirační křivky. Je bezrozměrnou veličinou. 
+`res_freq`: Hilbertovou tranformací vypočítaná a následně vyhlazená frekvence dýchání. Vyjadřuje časový vývoj frekvence dýchání, jde tedy o časový vývoj obrácených hodnot period mezi dvěma sousedními vrcholy respirační křivky. Je vyjádřena v cyklech za minutu, cpm. 
