@@ -10,13 +10,24 @@ Tento modul inkorporuje odpovědi dotazníkových šetření performerů do stru
 # Vstupy
 Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. Do strukturované databáze jsou následně v sekci `behaviour` přidány následující parametry:
 
-`state`: mentální úsilí probanda v daném okamžiku, parametr může nabývat hodnot `active`, `passive` a `ready` ve formátu `string`.
+* `state`: mentální úsilí probanda v daném okamžiku, parametr může nabývat hodnot `active`, `passive` a `ready` ve formátu `string`.
 
-`performative_capacity_selfevaluation': subjektivní hodnocení vlastních performativních schopností (dlouhodobé, generické - nikoliv přímo během experimentu), parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`. 
+* `performative_capacity_selfevaluation`: subjektivní hodnocení vlastních performativních schopností (dlouhodobé, generické - nikoliv přímo během experimentu), parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`. 
 
-`performation_quality_selfevaluation`: subjektivní hodnocení kvality performance během konkrétního experimentu, parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`.
+* `performation_quality_selfevaluation`: subjektivní hodnocení kvality performance během konkrétního experimentu, parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`.
 
-`performation_persuasion_selfevaluation`: subjektivní hodnocení persvazivnosti performance během konkrétního experimentu, parametr může nabývat hodnot `True` nebo `False` (případně `NaN` pro situace, které performer neumí posoudit) ve formátu `bool`.
+* `performation_persuasion_selfevaluation`: subjektivní hodnocení persvazivnosti performance během konkrétního experimentu, parametr může nabývat hodnot `True` nebo `False` (případně `NaN` pro situace, které performer neumí posoudit) ve formátu `bool`.
+
+* `most_persuasion_segment_selfevaluation`: subjektivní hodnocení nejvíce persvazivního momentu performance. Parametr je pointerem, ukazujícím na čas výskytu tohoto momentu. Pointer na příslušný čas ukazuje ve formě pořadí vzorku (tj. zahrnuje vzorkovací frekvenci) a je vyjádřen číslem ve formátu `int`. 
+
+* `less_persuasion_segment_selfevaluation`: to samé pro nejméně persvazivní moment.
+
+* `hardest segment`: to samé pro nejobtížnější moment.
+
+* `easiest segment`: to samé pro nejlehčí moment.
+
+* `pleasant segment`: to samé pro nejpříjemnější moment.
+
+* `unpleasant segment`: to samé pro nejnepříjemnější moment.
 
 
- 
