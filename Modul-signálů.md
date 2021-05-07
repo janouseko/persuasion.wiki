@@ -9,25 +9,17 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem experimentu
 
 `hr_smooth`: vyhlazená křivka tepové frekvence (vyhlazení je provedeno filtrací křivky Savitsky-Golay filtrem s oknem délky 50001 vzorků),
 
-`res_resolution`: je nastaveno jako bezrozměrná veličina kvůli tomu, že respirační křivka je snímána elasti
+`hr_smooth_derivation`: první derivace parametru `hr_smooth`, sloužící jako kvantifikátor rychlosti změn tepové frekvence,
 
-`hr_resolution`: je nastaveno na 1 BPM.
+`res_volume`: dechový objem, vypočtený jako násobek dechové amplitudy `res_amp` a dechové frekvence `res_freq`,
 
-`temp_head_resolution`: je nastaveno na 0.1 °C.
+`acc_mag`: míra akcelerometrického zrychlení v každém okamžiku, spočítaná jako odmocnina součtu mocnin akcelerometrických zrychlení ve všech třech osách, tj. `acc_x`, `acc_y`,
+ a `acc_z`,
 
-`temp_hand_resolution`: je nastaveno na 0.1 °C.
+`gyro_mag`: míra gyroskopického zrychlení v každém okamžiku, spočítaná jako odmocnina součtu mocnin gyroskopických zrychlení ve všech třech osách, tj. `gyro_x`, `gyro_y`,
+ a `gyro_z`,
 
-`temp_ear_resolution`: je nastaveno na 1 °C.
-
-`acc_resolution`: je nastaveno na 16-ti bitové rozlišení rozsahu +2G až -2G. 
-
-`gyro_resolution`: je nastaveno na 16-ti bitové rozlišení rozsahu 1000°/s. 
-
-`arousal_resolution`: je nastaveno na 1 %. 
-
-`valence_resolution`: je nastaveno na 1 %. 
-
-`marker_resolution`: je nastaveno na 1 %.  
+`impression`: odhad celkového dojmu v každém okamžiku performance, spočítaný jako součin arousalu `arousal` a valence `valence`. 
 
 # Výstupy
 Pracovní databáze je uložena ve formátu `.pickle` na lokální disk do pracovního adresáře.
