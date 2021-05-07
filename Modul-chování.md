@@ -3,6 +3,20 @@ Modul chování rozšiřuje pracovní databázi o výsledky subjektivního hodno
 
 # Použití
 Tento modul inkorporuje odpovědi dotazníkových šetření performerů do strukturované pracovní databáze. Jeho účelem je jednak přiřadit odpovědi ke korektnímu identifikátoru performera a jednak redukovat jejich textovou podobu do strojově zpracovatelného parametru. Pro tento účel je využita redukce odpovědí do tří datových typů: 
-* * `int`, umožňující přiřadit míru příslušnosti vyjádření ke škále 1 - 10 bodů (1 = nejméně, 10 = nejvíce), 
-* * `bool`, vyhovující otázkám typu ano/ne,
-* * `string` k textovým odpovědím. 
+* `int`, umožňující přiřadit míru příslušnosti vyjádření ke škále 1 - 10 bodů (1 = nejméně, 10 = nejvíce), 
+* `bool`, vyhovující otázkám typu ano/ne,
+* `string` k textovým odpovědím. 
+
+# Vstupy
+Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. Do strukturované databáze jsou následně v sekci `behaviour` přidány následující parametry:
+
+`state`: mentální úsilí probanda v daném okamžiku, parametr může nabývat hodnot `active`, `passive` a `ready` ve formátu `string`.
+
+`performative_capacity_selfevaluation': subjektivní hodnocení vlastních performativních schopností (dlouhodobé, generické - nikoliv přímo během experimentu), parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`. 
+
+`performation_quality_selfevaluation`: subjektivní hodnocení kvality performance během konkrétního experimentu, parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`.
+
+`performation_persuasion_selfevaluation`: subjektivní hodnocení persvazivnosti performance během konkrétního experimentu, parametr může nabývat hodnot `True` nebo `False` (případně `NaN` pro situace, které performer neumí posoudit) ve formátu `bool`.
+
+
+ 
