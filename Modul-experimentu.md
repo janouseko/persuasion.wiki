@@ -2,7 +2,7 @@
 Modul experimentu slouží k rozšíření databáze o informace týkající se cíle, návrhu a designu experimentu.
 
 # Použití
-Volitelný modul experimentu umožňuje k zaznamenaným datům přidat informaci o cíli, datu, místu a designu experimentu, včetně libovolných dalších poznámek ve formátu `string`. 
+Volitelný modul experimentu umožňuje k zaznamenaným datům přidat informaci o cíli, datu, místu a designu experimentu, včetně libovolných dalších poznámek ve formátu `string`. Použití modulu není softwarem požadováno, je však vhodné jej přesto využít kvůli integraci informací přímo do pracovní databáze. 
 
 # Vstupy
 Vstupem je strukturovaná databáze vytvořená předchozím modulem přístrojů. Informace o experimentu jsou přidány formou `string` řetězců bez omezení alokace paměti na počet znaků. Výčet informací není uzavřenou množinou. Mezi využívané informace patří:
