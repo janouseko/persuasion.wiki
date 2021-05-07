@@ -41,12 +41,30 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem chování `
 
 * `gyro_total_amount`: celková míra úhlového zrychlení během celé performance. Proměnná nabývá hodnotu typu `float32` a vyjadřuje množství pohybu v jednotkách úhlového zrychlení, tj. v °/s.
 
+* `hr_activity_correlation`: míra korelace mezi srdeční frekvencí performera a jeho recipienta v každém úseku performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
 
+* `hr_total_correlation`: míra korelace mezi srdeční frekvencí performera a jeho recipienta během celé performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
 
+* `temp_hand_activity_correlation`: míra korelace mezi teplotou prstu performera a jeho recipienta v každém úseku performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
 
+* `temp_hand_total_correlation`: míra korelace mezi teplotou prstu performera a jeho recipienta během celé performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
 
+* `temp_head_activity_correlation`: míra korelace mezi teplotou čela performera a jeho recipienta v každém úseku performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
 
-* `performation_quality_selfevaluation`: subjektivní hodnocení kvality performance během konkrétního experimentu, parametr může nabývat hodnot v intervalu `0` až `10` ve formátu `int`.
+* `temp_head_total_correlation`: míra korelace mezi teplotou čela performera a jeho recipienta během celé performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
+
+* `temp_ear_activity_correlation`: míra korelace mezi teplotou v oblasti mezi uchem a spánkovou oblastí hlavy performera a jeho recipienta v každém úseku performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
+
+* `temp_ear_total_correlation`: míra korelace mezi teplotou v oblasti mezi uchem a spánkovou oblastí hlavy performera a jeho recipienta během celé performance. Parametr nabývá hodnoty v rozsahu <0,1> ve formátu `int`.
+
+* `eeg_af7_alpha_activity_energy`, `eeg_af8_alpha_activity_energy`, `eeg_tp9_alpha_activity_energy` a `eeg_tp10_alpha_activity_energy`: energie v pásmu alfa pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v každém úseku performance. Parametr má formát `float` a jednotku [V^2/Hz].
+
+* `eeg_af7_alpha_total_energy`, `eeg_af8_alpha_total_energy`, `eeg_tp9_alpha_total_energy` a `eeg_tp10_alpha_total_energy`: energie v pásmu alfa pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v celé performanci. Parametr má formát `float` a jednotku [V^2/Hz].
+
+* `eeg_af7_beta_activity_energy`, `eeg_af8_beta_activity_energy`, `eeg_tp9_beta_activity_energy` a `eeg_tp10_beta_activity_energy`: energie v pásmu beta pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v každém úseku performance. Parametr má formát `float` a jednotku [V^2/Hz].
+
+* `eeg_af7_beta_total_energy`, `eeg_af8_beta_total_energy`, `eeg_tp9_beta_total_energy` a `eeg_tp10_beta_total_energy`: energie v pásmu beta pro oblast mozku určenou příslušnou elektrodou (AF7, AF8, TP9, TP10) v celé performanci. Parametr má formát `float` a jednotku [V^2/Hz].
+
 
 * `performation_persuasion_selfevaluation`: subjektivní hodnocení persvazivnosti performance během konkrétního experimentu, parametr může nabývat hodnot `True` nebo `False` (případně `NaN` pro situace, které performer neumí posoudit) ve formátu `bool`.
 
