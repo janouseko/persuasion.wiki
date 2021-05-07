@@ -30,4 +30,12 @@ Vstupem je strukturovaná databáze vytvořená předchozím modulem signálů. 
 
 * `unpleasant segment`: to samé pro nejnepříjemnější moment.
 
+* `is_pause_performation_dialoque`: subjektivní hodnocení existence vazby mezi performerem a recipientem během období komunikačního klidu. Parametr formátu `bool` nabývá hodnot `True` v případě, že performer indikoval zachování vazby i v době, kdy neperformoval či performoval neutrální emoci, v opačném případě nabývá hodnoty `False`. 
+
+* `is_recipient_feedback`: vyjadřuje, zda performer reagoval během peformance na svého recipienta (`True`) nebo nikoliv (`False`).
+
+* `is_recipient_respiratory_feedback`: vyjadřuje, zda se během performance soustředil performer na recipientův dech. Pokud ano, pak parametr nabývá hodnoty `True`, jinak `False`. 
+
+
+
 
