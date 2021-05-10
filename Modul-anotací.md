@@ -1,5 +1,5 @@
 # Význam
-Modul anotací rozšiřuje pracovní databázi o anotaci biosignálů ve všech fázích experimentů. 
+Modul anotací `incorporate_annotation.py` rozšiřuje pracovní databázi o anotaci biosignálů ve všech fázích experimentů. 
 
 # Použití
 Ke strukturované pracovní databázi jsou dodány anotační data, popisující činnost performerů a recipientů v konkrétních úsecích. Anotační data také obsahují binární kvantifikátor persvazivnosti performance, derivovaný ze subjektivního hodnocení performerů formou dotazníkového šetření. 
