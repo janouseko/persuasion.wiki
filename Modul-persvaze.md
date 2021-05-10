@@ -1,5 +1,5 @@
 # Význam
-Modul pro výpočet odhadu persvaze na základě vyhodnocených parametrů biosignálů a signálů.
+Modul pro výpočet odhadu persvaze `estimate_persuasion.py` na základě vyhodnocených parametrů biosignálů a signálů.
 
 # Použití
 Modul `estimate_persuasion.py` vypočítává odhad persvaze během performativní akce pro každou dvojici performer - recipient. 
