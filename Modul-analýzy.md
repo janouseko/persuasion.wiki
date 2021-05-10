@@ -1,5 +1,5 @@
 # Význam
-Modul analýzy vypočítává přes 40 parametrů biosignálů a signálů, sloužících pro vyhodnocení persvazivity performance. Těmito parametry rozšiřuje pracovní databázi. 
+Modul analýzy `analyse.py` vypočítává přes 40 parametrů biosignálů a signálů, sloužících pro vyhodnocení persvazivity performance. Těmito parametry rozšiřuje pracovní databázi. 
 
 # Použití
 Modul analýzy v sobě obsahuje řadu funkcí pro výpočet deskriptivních parametrů z původních biosignálů i z nich odvozených signálů. Obsahuje rovněž definici spektrálních pásem elektroencefalografického signálu a definice funkcí pro výpočet absolutní energie v těchto pásmech. Detailní popisy jednotlivých parametrů včetně jejich datových typů jsou uvedeny níže.
