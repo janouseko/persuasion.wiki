@@ -13,8 +13,11 @@ Vstupem modulu je pracovní databáze, vytvořená předchozím modulem `add_uni
 
 `recp_val_diff`: vypočítá, zda pro všechny emotivně zabarvené úseky performance platí, že pro ně recipient indikoval zápornější hodnotu valence, než pro jím předcházející úseky performance. Nabývá hodnoty `True` v případě, že toto platí pro všechny úseky, `False` v případě, že neplatí. 
 
-# compute, where there are decrements of R's valence between pause and subsequent performance
-recp_val_diff 
+`tot_acc_diff`: vypočítá, zda se performer a recipient víceméně shodují v celkovém množství pohybu hlavy vyjádřené lineárním zrychlením. V případě, že se víceméně shodují, nabývá parametr hodnoty `True`. V případě, že se liší výrazně, nabývá hodnoty `False`. 
+
+
+# compute, whether there are small difference between P's and R's total amount of linear acceleration
+tot_acc_diff = []
 
 # Výstup
 Výstupem modulu je tabulka shrnující odhadovanou míru persvaze a sada grafů pro její analýzu na základě průběhů biosignálů, signálů a časových řad vypočítaných parametrů. 
