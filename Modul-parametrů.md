@@ -8,4 +8,4 @@ Ke strukturované pracovní databázi jsou dodány `string` řetězce vysvětluj
 Vstupem modulu je pracovní databáze vytvořená předchozím modulem `analyse.py`.
 
 # Výstupy
-Pracovní databáze je uložena ve formátu .pickle na lokální disk do pracovního adresáře.
+Pracovní databáze je uložena ve formátu `.pickle` na lokální disk do pracovního adresáře.
