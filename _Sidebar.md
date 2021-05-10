@@ -1,3 +1,5 @@
+Rychlá navigace:
+
 * [Persvaze a její význam](https://github.com/janouseko/persuasion/wiki/Persvaze-a-jej%C3%AD-v%C3%BDznam)
 * [Software pro hodnocení persvaze](https://github.com/janouseko/persuasion/wiki/Software-pro-hodnocen%C3%AD-persvaze)
 * [Modul biosignálů](https://github.com/janouseko/persuasion/wiki/Modul-biosign%C3%A1l%C5%AF)
