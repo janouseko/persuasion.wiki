@@ -15,9 +15,17 @@ Vstupem modulu je pracovní databáze, vytvořená předchozím modulem `add_uni
 
 `tot_acc_diff`: vypočítá, zda se performer a recipient víceméně shodují v celkovém množství pohybu hlavy vyjádřené lineárním zrychlením. V případě, že se víceméně shodují, nabývá parametr hodnoty `True`. V případě, že se liší výrazně, nabývá hodnoty `False`. 
 
+`hr_corr`: vypočítá, zda spolu korelují performerova a recipientova teplota prstu. Pokud ano, nabývá parametr hodnoty `True`. V případě, že ne, nabývá hodnoty `False`.
 
-# compute, whether there are small difference between P's and R's total amount of linear acceleration
-tot_acc_diff = []
+`ars_invval_corr`: vypočítá, zda spolu korelují hodnota performerova arousalu a hodnota invertované recipientovy valence. Pokud ano, nabývá parametr hodnoty `True`. V případě, že ne, nabývá hodnoty `False`.
+
+`ars_corr`: vypočítá, zda spolu korelují performerův a recipientův arousal. Pokud ano, nabývá parametr hodnoty `True`. V případě, že ne, nabývá hodnoty `False`.
+
+
+
+
+# compute, where there is a mild correlation between P's and R's smoothed heart rate
+hr_corr = []
 
 # Výstup
 Výstupem modulu je tabulka shrnující odhadovanou míru persvaze a sada grafů pro její analýzu na základě průběhů biosignálů, signálů a časových řad vypočítaných parametrů. 
