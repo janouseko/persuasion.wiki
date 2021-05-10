@@ -1,5 +1,5 @@
 # Význam
-Modul signálů zajišťuje odvození nových signálů s vysokou diagnostickou hodnotou z naměřených biosignálů. 
+Modul signálů `evaluate_signals.py` zajišťuje odvození nových signálů s vysokou diagnostickou hodnotou z naměřených biosignálů. 
 
 # Použití
 Přestože se pro výpočet persvaze využívá řada zaznamenaných biosignálů, uložených v hierarchické struktuře pracovní databáze pod sekcí `record`, jejich samotné využití je pro výpočet nedostatečné. Modul biosignálů vypočítává šest nových signálů s vysokou diagnostickou hodnotou a ukládá je v hierarchické struktuře databáze do sekce `signal`. 
