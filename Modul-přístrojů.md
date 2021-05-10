@@ -1,5 +1,5 @@
 # Význam
-Modul přístrojů slouží k definování parametrů použitých akvizičních zařízení. 
+Modul přístrojů `incorporate_device` slouží k definování parametrů použitých akvizičních zařízení. 
 
 # Použití
 Pro záznam biosignálů byla využita akviziční zařízení, blíže popsaná v [Metodice pro hodnocení míry persvaze](). Pro účely stanovení míry persvaze z jimi naměřených dat je podstatné k časovým řadám záznamů přistupovat s individuálními vzorkovacími frekvencemi, aby byla zajištěna jejich synchronicita. Alternativní možností je všechny signály převzorkovat na společnou vzorkovací frekvenci. Signály v databázi záznamů jsou již převzorkovány na společnou vzorkovací frekvenci `FS`, činící 500 Hz. Dále je pro účely stanovení přesnosti odhadu persvaze důležité znát rozlišení jednotlivých biosignálů, k čemuž slouží definice parametrů `resolution` pro každý zpracovávaný biosignál. 
