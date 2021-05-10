@@ -1,5 +1,5 @@
 # Význam
-Modul biosignálů slouží pro načtení záznamů biologických signálů a jejich uložení do pracovní databáze.
+Modul biosignálů `load_biosignals` slouží pro načtení záznamů biologických signálů a jejich uložení do pracovní databáze.
 
 # Použití
 Předzpracované a odšumněné signály v databázi záznamů jsou načteny a asociovány k identifikátorům performerů a recipientů. Každý performer je identifikován symbolem `P` a pořadovým číslem formátu `int`. Každý recipient je identifikován symbolem `R` a pořadovým číslem shodným s performerem. 
