@@ -5,7 +5,16 @@ Modul pro výpočet odhadu persvaze na základě vyhodnocených parametrů biosi
 Modul `estimate_persuasion.py` vypočítává odhad persvaze během performativní akce pro každou dvojici performer - recipient. 
 
 # Vstup
+Vstupem modulu je pracovní databáze, vytvořená předchozím modulem `add_units_and_explanation.py`. Z jejích dat modul vypočítává nové parametry, sloužící pro odhad persvaze:
 
+`star_equality`: vypočítá, zda se rovnají počty začátků arousalů performera a recipienta. Nabývá hodnoty `True` v případě rovnosti, `False` v případě nerovnosti. 
+
+`enar_equality`: vypočítá, zda se rovnají počty konců arousalů performera a recipienta. Nabývá hodnoty `True` v případě rovnosti, `False` v případě nerovnosti. 
+
+`recp_val_diff`: vypočítá, zda pro všechny emotivně zabarvené úseky performance platí, že pro ně recipient indikoval zápornější hodnotu valence, než pro jím předcházející úseky performance. Nabývá hodnoty `True` v případě, že toto platí pro všechny úseky, `False` v případě, že neplatí. 
+
+# compute, where there are decrements of R's valence between pause and subsequent performance
+recp_val_diff 
 
 # Výstup
 Výstupem modulu je tabulka shrnující odhadovanou míru persvaze a sada grafů pro její analýzu na základě průběhů biosignálů, signálů a časových řad vypočítaných parametrů. 
