@@ -6,7 +6,7 @@ Předzpracované a odšumněné signály v databázi záznamů jsou načteny a a
 
 Je vytvořena časová osa pokrývající rozsah trvání performance. Signály v databázi záznamů jsou již převzorkovány na společnou vzorkovací frekvencí, činící 500 Hz.
 
-Je vytvořena struktura pracovní databáze a naplněna její část asociovaná s přezpracovanými biologickými záznamy. Hierarchická struktura databáze respektuje šablonu.
+Je vytvořena struktura pracovní databáze a naplněna její část asociovaná s přezpracovanými biologickými záznamy. Hierarchická struktura databáze respektuje [šablonu](https://drive.google.com/file/d/1uc2SFPpj8Pry_vkwLHHzDkcyqxr3AS_9/view?usp=sharing).
 
 # Vstupy
 Databáze biosignálů, formát `*.pickle`. Označení biosignálů je následující:
